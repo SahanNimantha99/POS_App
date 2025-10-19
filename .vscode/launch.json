@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch POSInvoiceApp",
+            "request": "launch",
+            "mainClass": "com.pos.Main",
+            "projectName": "POSInvoiceApp",
+            "classPaths": ["bin", "lib/sqlite-jdbc-3.50.3.0.jar"],
+            "vmArgs": "--enable-native-access=ALL-UNNAMED"
+        }
+    ]
+}
